@@ -1,0 +1,284 @@
+<odoo>
+    <!-- Vista de Búsqueda -->
+    <record id="view_mi_modelo_search" model="ir.ui.view">
+        <field name="name">mision.search</field>
+        <field name="model">mision_casa_por_casa.mision_casa_por_casa</field>
+        <field name="arch" type="xml">
+            <search>
+
+                <!-- Campo de búsqueda rápida (barra de búsqueda) -->
+                <field name="name"/>
+                <field name="numero"/>
+                <field name="colonia"/>
+                <field name="familia"/>
+                <field name="religion"/>
+                <field name="parroquia"/>
+                <field name="horario"/>
+                <field name="grupo"/>
+                <field name="telefono"/>
+                <field name="mail"/>
+                <field name="apostolado"/>
+                <field name="necesidad"/>
+                <field name="nota"/>
+
+                <!-- Permite al usuario escribir una fecha o año directamente en la barra -->
+                <field name="fecha"/>
+              
+                <separator/>
+                <!-- Filtro que se llamará 'Mis Registros' -->
+                <filter string="Mis Visitas" name="mis_misiones_filtro" domain="[('create_uid', '=', uid)]"/>
+
+                <!-- Filtros (Condiciones AND/OR) -->
+                <filter string="Atendieron" name="filter_atendieron" domain="[('atendieron', '=', True)]"/>
+                <filter string="Acepto 2a Visita" name="filter_acepto_2a_visita" domain="[('visita', '=', True)]"/>
+                <filter string="Asisten a misa a la colonia" name="filter_asisten_misa_coloni" domain="[('asisten', '=', True)]"/>
+                <!-- Filtros Rápidos de Fecha -->
+                <!-- Hoy -->
+                <filter string="Visitas de Hoy" name="today" domain="[('fecha', '&gt;=', context_today().strftime('%Y-%m-%d 00:00:00')), ('fecha', '&lt;=', context_today().strftime('%Y-%m-%d 23:59:59'))]"/>
+
+                <!-- Visitas del mes en curso -->
+                <filter string="Este Mes" name="this_month" domain="[('fecha', '&gt;=', context_today().strftime('%Y-%m-01')), ('fecha', '&lt;', (context_today() + datetime.timedelta(days=31)).strftime('%Y-%m-01'))]"/>
+
+                <!-- Visitas del año en curso -->
+                <filter string="Este Año" name="this_year" domain="[('fecha', '&gt;=', context_today().strftime('%Y-01-01')), ('fecha', '&lt;=', context_today().strftime('%Y-12-31'))]"/>
+
+                <!-- Filtros adicionales -->
+                <filter string="Archivados" name="inactive" domain="[('atendieron', '=', False)]"/>
+
+                <!-- Filtros Rápidos de Fecha: Proxima Visita -->
+                <!-- Hoy -->
+                <filter string="Proxima de Hoy" name="today" domain="[('proxima_visita', '&gt;=', context_today().strftime('%Y-%m-%d 00:00:00')), ('proxima_visita', '&lt;=', context_today().strftime('%Y-%m-%d 23:59:59'))]"/>
+
+                <!-- Visitas del mes en curso -->
+                <filter string="Proxima Este Mes" name="this_month" domain="[('proxima_visita', '&gt;=', context_today().strftime('%Y-%m-01')), ('proxima_visita', '&lt;', (context_today() + datetime.timedelta(days=31)).strftime('%Y-%m-01'))]"/>
+
+                <!-- Visitas del año en curso -->
+                <filter string="Proxima Este Año" name="this_year" domain="[('proxima_visita', '&gt;=', context_today().strftime('%Y-01-01')), ('proxima_visita', '&lt;=', context_today().strftime('%Y-12-31'))]"/>
+
+                <!-- Filtros adicionales -->
+                <filter string="Archivados" name="inactive" domain="[('atendieron', '=', False)]"/>
+                
+                <group>
+                    <!-- Agrupaciones -->
+                    <filter string="Calle" name="group_by_name" context="{'group_by': 'name'}"/>
+                    <filter string="Número" name="group_by_numero" context="{'group_by': 'numero'}"/>
+                    <filter string="Colonia" name="group_by_name" context="{'group_by': 'colonia'}"/>
+                    <filter string="Atendieron al equipo" name="group_by_atendieron" context="{'group_by': 'atendieron'}"/>
+                    <filter string="Nombre de la familia o persona que atendio" name="group_by_familia" context="{'group_by': 'familia'}"/>
+                    <filter string="Acepto 2a visita" name="group_by_visita" context="{'group_by': 'visita'}"/>
+                    <filter string="De que religión es la familia" name="group_by_religion" context="{'group_by': 'religion'}"/>
+                    <filter string="Asisten a misa en la colonia'" name="group_by_asisten" context="{'group_by': 'asisten'}"/>
+                    <filter string="A que parroquia de la colonia asisten" name="group_by_parroquia" context="{'group_by': 'parroquia'}"/>
+                    <filter string="En que horario asiste a misa" name="group_by_horario" context="{'group_by': 'horario'}"/>
+                    <filter string="A que grupo estan interesados" name="group_by_grupo" context="{'group_by': 'grupo'}"/>
+                    <filter string="Teléfono" name="group_by_telefono" context="{'group_by': 'telefono'}"/>
+                    <filter string="Correo electrónico" name="group_by_mail" context="{'group_by': 'mail'}"/>
+                    <filter string="Apostolado" name="group_by_apostolado" context="{'group_by': 'apostolado'}"/>
+                    <filter string="Necesidad" name="group_by_name" context="{'group_by': 'necesidad'}"/>
+                    <!-- Odoo desglosa automáticamente en Año > Trimestre > Mes > Día -->
+                    <filter string="Fecha" name="group_by_fecha" context="{'group_by': 'fecha'}"/>
+                    <filter string="Proxima Visita" name="group_by_proxima_visita" context="{'group_by': 'proxima_visita'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <data>
+      <record id="mision_kanban_view" model="ir.ui.view">
+          <field name="name">mision.kanban.view</field>
+          <field name="model">mision_casa_por_casa.mision_casa_por_casa</field>
+          <field name="arch" type="xml">
+              <kanban default_order="es_favorito desc, name asc">
+                  <field name="name"/>
+                  <field name="es_favorito"/>
+                  <field name="numero"/>
+                  <field name="nota"/>
+
+                  <templates>
+                      <!--<t t-name="card">
+                          <div class="oe_kanban_card">
+                              <strong>
+                                  <field name="name"/>
+                              </strong>
+                              
+                              <div>
+                                <field name="es_favorito" widget="boolean_favorite" nolabel="1"/>
+                              </div>
+                              <div>
+                                  <field name="numero"/>
+                              </div>
+                              <div>
+                                  <field name="nota"/>
+                              </div>
+                          </div>
+                      </t>-->
+
+                      <t t-name="card">
+                          <div class="oe_kanban_global_click p-3">
+                              
+                              <!-- RENGLÓN 1: Favorito y Nombre alineados horizontalmente -->
+                              <div class="d-flex align-items-center mb-2">
+                                  <!-- Estrella a la izquierda con un pequeño margen a la derecha -->
+                                  <div class="me-2">
+                                      <field name="es_favorito" widget="boolean_favorite" nolabel="1"/>
+                                  </div>
+                                  <!-- Nombre al lado de la estrella -->
+                                  <strong class="o_kanban_record_title fs-4">
+                                      <field name="name"/>
+                                  </strong>
+                              </div>
+                              
+                              <!-- RENGLÓN 2: Dato adicional abajo -->
+                              <div class="mb-1">
+                                  <span>Número: <field name="numero"/></span>
+                              </div>
+
+                              <div class="mb-1">
+                                  <span>Colonia: <field name="colonia"/></span>
+                              </div>
+
+                              <div class="mb-1">
+                                  <span>Próxima Visita:: <field name="proxima_visita"/></span>
+                              </div>
+
+                              <!-- RENGLÓN 3: Otro dato de ejemplo abajo -->
+                              <div>
+                                  <span>Nota: <field name="nota"/></span>
+                              </div>
+                              
+                          </div>
+                      </t>
+                  </templates>
+              </kanban>
+          </field>
+      </record>
+
+      <record id="mision_list_view" model="ir.ui.view">
+        <field name="name">mision.list.view</field>
+        <field name="model">mision_casa_por_casa.mision_casa_por_casa</field>
+        <field name="arch" type="xml">
+          <list default_order="fecha desc, name asc">
+            <field name="create_date"/>
+            <field name="name"/>
+            <!--<field name="es_favorito" widget="boolean_favorite" nolabel="1"/>-->
+            <field name="numero"/>
+            <field name="colonia"/>
+            <field name="proxima_visita"/>
+            <field name="create_uid"/>
+            <field name="atendieron" optional="hide"/>
+            <field name="familia" optional="show"/>
+            <field name="visita" optional="hide"/>
+            <field name="religion" optional="show"/>
+            <field name="asisten" optional="hide"/>
+            <field name="parroquia" optional="show"/>
+            <field name="horario" optional="show"/>
+            <field name="grupo" optional="show"/>
+            <field name="telefono" optional="hide"/>
+            <field name="mail" optional="hide"/>
+            <field name="apostolado" optional="hide"/>
+            <field name="necesidad" optional="hide"/>
+            <field name="nota" optional="hide"/>
+          </list>
+        </field>
+      </record>
+
+      <record id="mision_form_view" model="ir.ui.view">
+        <field name="name">mision.form.view</field>
+        <field name="model">mision_casa_por_casa.mision_casa_por_casa</field>
+        <field name="arch" type="xml">
+          <form>
+            <div class="border"><!-- class="col-4 mb-2 ml-5 p-4 -->
+              <!--<group>
+                <div class="oe_title">
+                  <h3 class="mb-0">Fecha: <field name="fecha" class="oe_inline"/></h3>
+                </div>
+              </group>-->
+              <group>
+                <!-- Widget de estrella para marcar como favorito -->
+                <div class="oe_title"><h1><field name="es_favorito" widget="boolean_favorite" nolabel="1"/></h1></div>
+                <div class="oe_title">
+                    <h3>
+                        <field name="name" placeholder="Nombre de la Calle"/>
+                    </h3>
+                </div>
+              </group>
+              <group>
+                <div class="oe_title ml-2">
+                  <h3>
+                    <field name="numero" placeholder="Número de la Calle" class="oe_inline ms-5"/>
+                  </h3>
+                </div>
+              </group>
+              <group>
+                <div class="oe_title ml-2">
+                  <h3>
+                    <span>Colonia: <field name="colonia" class="oe_inline"/></span>
+                  </h3>
+                </div>
+              </group>
+            </div>
+            <div class="border"><!---class="col-4 mb-2 ml-5 p-4-->
+              <group>
+                <field name="atendieron"/>
+              </group>
+              <group>
+                <field name="familia"/>
+              </group>
+              <group>
+                <field name="visita"/>
+              </group>
+              <group>
+                <field name="religion"/>
+              </group>
+              <group>
+                <field name="asisten"/>
+              </group>
+              <group>
+                <field name="parroquia"/>
+              </group>
+              <group>
+                <field name="horario"/>
+              </group>
+              <group>
+                <field name="grupo"/>
+              </group>
+              <group>
+                <field name="telefono" widget="phone"/>
+              </group>
+              <group>
+                <field name="mail" widget="email"/>
+              </group>
+              <group>
+                <field name="proxima_visita"/>
+              </group>
+              <group>
+                <field name="apostolado"/>
+              </group>
+              <group>
+                <field name="necesidad"/>
+              </group>
+              <group>
+                <field name="nota"/>
+              </group>
+            </div>
+            <!-- Aquí se incluye el widget del chatter -->
+            <div class="oe_chatter">
+                <chatter/>
+            </div>
+          </form>
+        </field>
+      </record>
+
+      <record id="mision_action" model="ir.actions.act_window">
+        <field name="name">Visitas</field>
+        <field name="res_model">mision_casa_por_casa.mision_casa_por_casa</field>
+        <field name="view_mode">kanban,list,form</field>
+        <!-- Activamos el filtro por defecto aquí -->
+        <field name="context">{'search_default_mis_misiones_filtro': 1}</field>
+        <field name="search_view_id" ref="view_mi_modelo_search"/>
+      </record>
+
+      <menuitem id="menu_root" name="Visitas" web_icon="mision_casa_por_casa,static/description/icon.png"/>
+      <menuitem id="menu_casa" name="Casa Por Casa" parent="menu_root"/>
+      <menuitem id="menu_lista_casa" name="Lista de Visitas" parent="menu_casa" action="mision_action"/>
+    </data>
+</odoo>

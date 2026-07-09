@@ -1,0 +1,711 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* mision_casa_por_casa
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-03 17:59+0000\n"
+"PO-Revision-Date: 2026-07-03 17:59+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__horario__10
+msgid "10 am"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__horario__11
+msgid "11 am"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__horario__12
+msgid "12 pm"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__horario__13
+msgid "13 pm"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__horario__17
+msgid "17 pm"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__horario__18
+msgid "18 pm"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__horario__19
+msgid "19 pm"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__horario__20
+msgid "20 pm"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__horario__8
+msgid "8 am"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__horario__9
+msgid "9 am"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid ""
+"<br/>\n"
+"                                    <strong>Colonia:</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid ""
+"<br/>\n"
+"                                    <strong>Fecha de Registro:</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid ""
+"<br/>\n"
+"                                    <strong>Número:</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>A que grupo estan interesados</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>A que parroquia de la colonia asisten</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>Acepto 2a visita</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>Asisten a misa en la colonia</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>Atendieron al equipo</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>Calle:</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>Comentarios Adicionales</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>Correo electrónico</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>De que religión es la familia</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>En que horario asiste a misa</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>Nombre de la familia o persona que atendio</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>Próxima Visita</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>Responsable:</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "<strong>Teléfono</strong>"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "A que grupo estan interesados"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__grupo
+msgid "A que grupo estan interesados:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "A que parroquia de la colonia asisten"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__parroquia
+msgid "A que parroquia de la colonia asisten:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Acepto 2a Visita"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Acepto 2a visita"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__visita
+msgid "Acepto 2a visita:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Archivados"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Asisten a misa a la colonia"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Asisten a misa en la colonia'"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__asisten
+msgid "Asisten a misa en la colonia:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Atendieron"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Atendieron al equipo"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__atendieron
+msgid "Atendieron al equipo:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Calle"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.ui.menu,name:mision_casa_por_casa.menu_casa
+msgid "Casa Por Casa"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__grupo__catechesis
+msgid "Catequesis"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__religion__catholic
+msgid "Católica"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Colonia"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__colonia
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.mision_form_view
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.mision_kanban_view
+msgid "Colonia:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "Concepto"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__mail
+msgid "Correo de contacto principal:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Correo electrónico"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__religion__christian
+msgid "Cristiana"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "De que religión es la familia"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__religion
+msgid "De que religión es la familia:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "En que horario asiste a misa"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__horario
+msgid "En que horario asiste a misa:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Este Año"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Este Mes"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__religion__evangelists
+msgid "Evangelistas"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__grupo__family_pastoral
+msgid "Familia pastoral"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__es_favorito
+msgid "Favorito:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Fecha"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__fecha
+msgid "Fecha:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,help:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__colonia__gpe_ins
+msgid "Guadalupe Insurgentes"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__id
+msgid "ID"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,help:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,help:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,help:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__colonia__indus
+msgid "Industrial"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "Información Recolectada"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.ui.menu,name:mision_casa_por_casa.menu_lista_casa
+msgid "Lista de Visitas"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "Logo de la Compañía"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Mis Visitas"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "Misión Casa por Casa"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__religion__non_believers
+msgid "No creyentes"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__religion__they_refused_to_give_information
+msgid "No quisieron dar información"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.mision_form_view
+msgid "Nombre de la Calle"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__name
+msgid "Nombre de la calle visitada:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Nombre de la familia o persona que atendio"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__familia
+msgid "Nombre de la familia o persona que atendio:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.mision_kanban_view
+msgid "Nota:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__nota
+msgid "Notas adicionales:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,help:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,help:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Número"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__numero
+msgid "Número de casa visitada:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.mision_form_view
+msgid "Número de la Calle"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.mision_kanban_view
+msgid "Número:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__colonia__other
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__parroquia__other
+msgid "Otra"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__horario__other
+msgid "Otro"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__grupo__other
+msgid "Otros"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__parroquia__parish_of_the_assumption
+msgid "Parroquia La Asunción"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__parroquia__parish_of_the_passion_of_christ
+msgid "Parroquia de la Pasión de Cristo"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__grupo__youth_ministry
+msgid "Pastoral juvenil"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__grupo__social_pastoral
+msgid "Pastoral social"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Proxima Este Año"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Proxima Este Mes"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Proxima Visita"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Proxima de Hoy"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__proxima_visita
+msgid "Próxima Visita:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.mision_kanban_view
+msgid "Próxima Visita::"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.reporte_mision_template
+msgid "Reporte de Visita de Campo"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,help:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Teléfono"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,field_description:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__telefono
+msgid "Teléfono de contacto principal:"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields,help:mision_casa_por_casa.field_mision_casa_por_casa_mision_casa_por_casa__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model.fields.selection,name:mision_casa_por_casa.selection__mision_casa_por_casa_mision_casa_por_casa__colonia__vall
+msgid "Vallejo"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.actions.act_window,name:mision_casa_por_casa.mision_action
+#: model:ir.actions.report,name:mision_casa_por_casa.action_report_mision_casa_por_casa
+#: model:ir.ui.menu,name:mision_casa_por_casa.menu_root
+msgid "Visitas"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model:ir.model,name:mision_casa_por_casa.model_mision_casa_por_casa_mision_casa_por_casa
+msgid "Visitas Casa por Casa"
+msgstr ""
+
+#. module: mision_casa_por_casa
+#: model_terms:ir.ui.view,arch_db:mision_casa_por_casa.view_mi_modelo_search
+msgid "Visitas de Hoy"
+msgstr ""

@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Registro del reporte en la base de datos -->
+    <record id="action_report_mision_casa_por_casa" model="ir.actions.report">
+        <field name="name">Visitas</field>
+        <field name="model">mision_casa_por_casa.mision_casa_por_casa</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">mision_casa_por_casa.reporte_mision_template</field>
+        <field name="report_file">mision_casa_por_casa.reporte_mision_template</field>
+        <field name="binding_model_id" ref="model_mision_casa_por_casa_mision_casa_por_casa"/>
+        <field name="binding_type">report</field>
+    </record>
+
+    <!-- 2. PLANTILLA QWEB: Define el diseño visual del documento PDF -->
+    <template id="reporte_mision_template">
+        <t t-call="web.html_container">
+            <t t-call="web.external_layout">
+                <div class="page" style="font-family: Arial, sans-serif;">
+                    <div class="row align-items-center mb-4" style="border-bottom: 2px solid #dee2e6; padding-bottom: 15px;">
+                        <!-- Columna Izquierda (33.3% del ancho): Logo pegado a la izquierda -->
+                        <div class="col-2 text-start text-left">
+                            <t t-if="res_company.logo">
+                                <img t-att-src="image_data_uri(res_company.logo)" style="max-height: 125px; max-width: auto; display: inline-block; object-fit: contain;" alt="Logo de la Compañía"/>
+                            </t>
+                        </div>
+                        <!-- Columna Central (33.3% del ancho): Encabezado estrictamente en el centro de la hoja -->
+                        <!-- <div class="col-6 text-center" style="border-bottom: 2px solid #000; padding-bottom: 10px; margin-bottom: 20px;"> -->
+                        <div class="col-8 text-center">
+                            <h2>Misión Casa por Casa</h2>
+                            <h4>Reporte de Visita de Campo</h4>
+                            <!-- <h2 class="text-uppercase font-weight-bold m-0" style="line-height: 1; letter-spacing: 0.5px;">FACTURA</h2>
+                            <div class="text-muted small mt-1">Nº: <t t-out="doc.name if 'name' in doc else ''"/></div> -->
+                        </div>
+                    </div>
+                    <!-- Encabezado del Reporte -->
+                    <!-- <div class="text-center" style="border-bottom: 2px solid #000; padding-bottom: 10px; margin-bottom: 20px;">
+                        Logo directamente desde la empresa
+                        <div class="col-2 text-start">
+                            <t t-if="res_company.logo">
+                                <img t-att-src="image_data_uri(res_company.logo)" style="max-height: 150px; max-width: 100%; object-fit: contain;" alt="Logo de la Compañía"/>
+                            </t>
+                        </div>
+                        Logo del usuario activo de la empresa
+                        <t t-if="env.company.logo">
+                            <img t-att-src="image_data_uri(env.company.logo)" style="max-height: 50px;" alt="Logo de la Compañía"/>
+                        </t>
+                        <h2>Misión Casa por Casa</h2>
+                        <h4>Reporte de Visita de Campo</h4>
+                    </div> -->
+
+                    <!-- Bucle para iterar los registros seleccionados -->
+                    <t t-foreach="docs" t-as="o">
+                        <div style="page-break-after: always; margin-bottom: 30px;">
+                            <!-- Datos principales del registro -->
+                            <div class="row">
+                                <div class="col-6">
+                                    <strong>Calle:</strong> <span t-field="o.name"/><br/>
+                                    <strong>Número:</strong> <span t-field="o.numero"/><br/>
+                                    <strong>Colonia:</strong> <span t-field="o.colonia"/><br/>
+                                    <strong>Fecha de Registro:</strong> <span t-field="o.create_date" t-options='{"widget": "datetime"}'/>
+                                </div>
+                                <div class="col-6 text-end">
+                                    <strong>Responsable:</strong> <span t-field="o.create_uid.name"/>
+                                </div>
+                            </div>
+
+                            <!-- Tabla de contenido o campos personalizados -->
+                            <table class="table table-bordered mt-4">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Concepto</th>
+                                        <th>Información Recolectada</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <t t-if="o.atendieron">
+                                        <tr>
+                                            <td><strong>Atendieron al equipo</strong></td>
+                                            <td><span t-field="o.atendieron"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.familia">
+                                        <tr>
+                                            <td><strong>Nombre de la familia o persona que atendio</strong></td>
+                                            <td><span t-field="o.familia"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.visita">
+                                        <tr>
+                                            <td><strong>Acepto 2a visita</strong></td>
+                                            <td><span t-field="o.visita"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.religion">
+                                        <tr>
+                                            <td><strong>De que religión es la familia</strong></td>
+                                            <td><span t-field="o.religion"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.asisten">
+                                        <tr>
+                                            <td><strong>Asisten a misa en la colonia</strong></td>
+                                            <td><span t-field="o.asisten"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.parroquia">
+                                        <tr>
+                                            <td><strong>A que parroquia de la colonia asisten</strong></td>
+                                            <td><span t-field="o.parroquia"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.horario">
+                                        <tr>
+                                            <td><strong>En que horario asiste a misa</strong></td>
+                                            <td><span t-field="o.horario"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.grupo">
+                                        <tr>
+                                            <td><strong>A que grupo estan interesados</strong></td>
+                                            <td><span t-field="o.grupo"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.telefono">
+                                        <tr>
+                                            <td><strong>Teléfono</strong></td>
+                                            <td><span t-field="o.telefono"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.mail">
+                                        <tr>
+                                            <td><strong>Correo electrónico</strong></td>
+                                            <td><span t-field="o.mail"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.proxima_visita">
+                                        <tr>
+                                            <td><strong>Próxima Visita</strong></td>
+                                            <td><span t-field="o.proxima_visita"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.apostolado">
+                                        <tr>
+                                            <td><strong>Apostolado</strong></td>
+                                            <td><span t-field="o.apostolado"/></td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="o.necesidad">
+                                        <tr>
+                                            <td><strong>Necesidad</strong></td>
+                                            <td><span t-field="o.necesidad"/></td>
+                                        </tr>
+                                    </t>
+                                    <!-- NOTA: Reemplaza 'o.comentario' con campos reales que existan en tu modelo -->
+                                    <t t-if="o.nota">
+                                        <tr>
+                                            <td><strong>Comentarios Adicionales</strong></td>
+                                            <td><span t-field="o.nota"/></td>
+                                        </tr>
+                                    </t>
+                                </tbody>
+                            </table>
+                        </div>
+                    </t>
+                </div>
+            </t>
+        </t>
+    </template>
+</odoo>
