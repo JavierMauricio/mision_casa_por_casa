@@ -17,6 +17,7 @@
                 <field name="grupo"/>
                 <field name="telefono"/>
                 <field name="mail"/>
+                <field name="usuario"/>
                 <field name="apostolado"/>
                 <field name="necesidad"/>
                 <field name="nota"/>
@@ -26,7 +27,7 @@
               
                 <separator/>
                 <!-- Filtro que se llamará 'Mis Registros' -->
-                <filter string="Mis Visitas" name="mis_misiones_filtro" domain="[('create_uid', '=', uid)]"/>
+                <filter string="Mis Visitas" name="mis_misiones_filtro" domain="[('usuario', '=', uid)]"/>
 
                 <!-- Filtros (Condiciones AND/OR) -->
                 <filter string="Atendieron" name="filter_atendieron" domain="[('atendieron', '=', True)]"/>
@@ -75,6 +76,7 @@
                     <filter string="Correo electrónico" name="group_by_mail" context="{'group_by': 'mail'}"/>
                     <filter string="Apostolado" name="group_by_apostolado" context="{'group_by': 'apostolado'}"/>
                     <filter string="Necesidad" name="group_by_name" context="{'group_by': 'necesidad'}"/>
+                    <filter string="Creado por" name="group_by_name" context="{'group_by': 'usuario'}"/>
                     <!-- Odoo desglosa automáticamente en Año > Trimestre > Mes > Día -->
                     <filter string="Fecha" name="group_by_fecha" context="{'group_by': 'fecha'}"/>
                     <filter string="Proxima Visita" name="group_by_proxima_visita" context="{'group_by': 'proxima_visita'}"/>
@@ -137,7 +139,15 @@
                               </div>
 
                               <div class="mb-1">
-                                  <span>Próxima Visita:: <field name="proxima_visita"/></span>
+                                  <span>Creado el: <field name="fecha"/></span>
+                              </div>
+
+                              <div class="mb-1">
+                                  <span>Creado por: <field name="usuario"/></span>
+                              </div>
+
+                              <div class="mb-1">
+                                  <span>Próxima Visita: <field name="proxima_visita"/></span>
                               </div>
 
                               <!-- RENGLÓN 3: Otro dato de ejemplo abajo -->
@@ -157,13 +167,13 @@
         <field name="model">mision_casa_por_casa.mision_casa_por_casa</field>
         <field name="arch" type="xml">
           <list default_order="fecha desc, name asc">
-            <field name="create_date"/>
+            <field name="fecha"/>
             <field name="name"/>
             <!--<field name="es_favorito" widget="boolean_favorite" nolabel="1"/>-->
             <field name="numero"/>
             <field name="colonia"/>
             <field name="proxima_visita"/>
-            <field name="create_uid"/>
+            <field name="usuario" optional="hide"/>
             <field name="atendieron" optional="hide"/>
             <field name="familia" optional="show"/>
             <field name="visita" optional="hide"/>
